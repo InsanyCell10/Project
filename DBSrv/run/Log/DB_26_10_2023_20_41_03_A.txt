@@ -1,0 +1,4 @@
+[26/10/2023][20:41:03]  | -system start log[26/10/2023][20:43:34]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][20:43:34]  | -system -Write Ranking[26/10/2023][20:43:34]  | -system -Write Ranking[26/10/2023][20:45:39]  | -system clo server fd 0[26/10/2023][20:46:04]  | -system Read 1 ranking entries in 0.16 seconds.
+[26/10/2023][20:46:04]  | -system -Write Ranking[26/10/2023][20:46:04]  | -system -Write Ranking[26/10/2023][20:48:35]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][20:48:35]  | -system -Write Ranking[26/10/2023][20:48:35]  | -system -Write Ranking[26/10/2023][20:49:00]  | -system clo server fd 0

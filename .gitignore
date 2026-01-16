@@ -1,0 +1,14 @@
+Compilados/
+*.exe
+*.dll
+*.zip
+*.rar
+*.7z
+__pycache__/
+.vscode/
+.idea/
+bin/
+obj/
+dist/
+build/
+.env

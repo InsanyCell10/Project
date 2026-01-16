@@ -1,0 +1,1 @@
+[21/11/2023][10:29:48]  | -system start log[21/11/2023][10:30:07]  | -system clo server fd 0

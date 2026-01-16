@@ -1,0 +1,4 @@
+[16/11/2023][10:08:37]  | -system start log[16/11/2023][10:08:49]  | -system clo server fd 0[16/11/2023][10:11:08]  | -system Read 5 ranking entries in 0.0 seconds.
+[16/11/2023][10:11:08]  | -system -Write Ranking[16/11/2023][10:11:08]  | -system -Write Ranking[16/11/2023][10:13:39]  | -system Read 5 ranking entries in 0.0 seconds.
+[16/11/2023][10:13:39]  | -system -Write Ranking[16/11/2023][10:13:39]  | -system -Write Ranking[16/11/2023][10:14:31]  | -system clo server fd 0[16/11/2023][10:16:10]  | -system Read 5 ranking entries in 0.0 seconds.
+[16/11/2023][10:16:10]  | -system -Write Ranking[16/11/2023][10:16:10]  | -system -Write Ranking[16/11/2023][10:17:03]  | 1111 create character [Foemixss][16/11/2023][10:17:54]  | -system clo server fd 0

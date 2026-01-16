@@ -1,0 +1,15 @@
+[26/10/2023][15:18:26]  | -system start log[26/10/2023][15:20:56]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:20:56]  | -system -Write Ranking[26/10/2023][15:20:56]  | -system -Write Ranking[26/10/2023][15:23:27]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:23:27]  | -system -Write Ranking[26/10/2023][15:23:27]  | -system -Write Ranking[26/10/2023][15:25:58]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:25:58]  | -system -Write Ranking[26/10/2023][15:25:58]  | -system -Write Ranking[26/10/2023][15:28:29]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:28:29]  | -system -Write Ranking[26/10/2023][15:28:29]  | -system -Write Ranking[26/10/2023][15:28:50]  | -system clo server fd 0[26/10/2023][15:31:00]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:31:00]  | -system -Write Ranking[26/10/2023][15:31:00]  | -system -Write Ranking[26/10/2023][15:33:30]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:33:30]  | -system -Write Ranking[26/10/2023][15:33:30]  | -system -Write Ranking[26/10/2023][15:33:38]  | -system clo server fd 0[26/10/2023][15:36:01]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:36:01]  | -system -Write Ranking[26/10/2023][15:36:01]  | -system -Write Ranking[26/10/2023][15:38:32]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:38:32]  | -system -Write Ranking[26/10/2023][15:38:32]  | -system -Write Ranking[26/10/2023][15:41:02]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:41:02]  | -system -Write Ranking[26/10/2023][15:41:02]  | -system -Write Ranking[26/10/2023][15:43:32]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:43:32]  | -system -Write Ranking[26/10/2023][15:43:32]  | -system -Write Ranking[26/10/2023][15:46:03]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:46:03]  | -system -Write Ranking[26/10/2023][15:46:03]  | -system -Write Ranking[26/10/2023][15:48:34]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:48:34]  | -system -Write Ranking[26/10/2023][15:48:34]  | -system -Write Ranking[26/10/2023][15:51:05]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:51:05]  | -system -Write Ranking[26/10/2023][15:51:05]  | -system -Write Ranking[26/10/2023][15:53:35]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:53:35]  | -system -Write Ranking[26/10/2023][15:53:35]  | -system -Write Ranking[26/10/2023][15:54:10]  | -system clo server fd 0

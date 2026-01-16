@@ -1,0 +1,8 @@
+[26/10/2023][16:13:10]  | -system start log[26/10/2023][16:15:41]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][16:15:41]  | -system -Write Ranking[26/10/2023][16:15:41]  | -system -Write Ranking[26/10/2023][15:28:29]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:28:29]  | -system -Write Ranking[26/10/2023][15:28:29]  | -system -Write Ranking[26/10/2023][15:31:00]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:31:00]  | -system -Write Ranking[26/10/2023][15:31:00]  | -system -Write Ranking[26/10/2023][15:31:32]  | -system clo server fd 0[26/10/2023][15:33:30]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:33:30]  | -system -Write Ranking[26/10/2023][15:33:30]  | -system -Write Ranking[26/10/2023][15:36:01]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:36:01]  | -system -Write Ranking[26/10/2023][15:36:01]  | -system -Write Ranking[26/10/2023][15:38:31]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:38:31]  | -system -Write Ranking[26/10/2023][15:38:31]  | -system -Write Ranking[26/10/2023][15:41:02]  | -system Read 1 ranking entries in 0.0 seconds.
+[26/10/2023][15:41:02]  | -system -Write Ranking[26/10/2023][15:41:02]  | -system -Write Ranking[26/10/2023][15:42:19]  | -system clo server fd 0
